@@ -80,7 +80,7 @@ export default [
         __raw_import__: "readonly",
       },
 
-      ecmaVersion: 2025,
+      ecmaVersion: 2026,
       sourceType: "module",
     },
 
